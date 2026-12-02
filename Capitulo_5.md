@@ -1319,7 +1319,7 @@ La integración parte de los repositorios [frontend-bicigo](https://github.com/S
 | backend-bicigo / develop | [8405e55](https://github.com/Startup-Chapa/backend-bicigo/commit/8405e55) | fix: add some datails to conecto frontend | TheEngineEdu | 12/11/2026 |
 | backend-bicigo / main | [ff39ddd](https://github.com/Startup-Chapa/backend-bicigo/commit/ff39ddd) | fix:add final | TheEngineEdu | 12/11/2026 |
 
-Estos commits son antecedentes comprobados, no contribuciones atribuidas al Sprint 4. Al 27/11/2026, las ramas main y develop del frontend no muestran commits posteriores al 10/10/2026. Se requiere identificar la rama efectiva de integración y registrar los nuevos commits del Sprint 4, junto con su autor, fecha, mensaje y evidencia de GitHub Pulse.
+Estos commits son antecedentes comprobados, no contribuciones atribuidas al Sprint 4. La revisión del 02/12/2026 confirma nuevos cambios en feature/corrections del frontend y feature/jwt-iam del backend, integrados en develop y main.
 
 <!-- SPRINT4-COMMITS-START -->
 
@@ -1338,19 +1338,54 @@ Durante el Sprint 4, el desarrollo se orienta hacia la integración de los servi
 
 **Commit History**
 
-El siguiente registro comprende los commits identificados desde el 13 de noviembre de 2026, fecha provisional de inicio del Sprint 4, hasta el 27 de noviembre de 2026. Los commits compartidos entre ramas se contabilizan una sola vez.
+Registro actualizado al 02/12/2026 (03:20, Lima), desde el 13/11/2026 (inicio provisional del Sprint 4). Se revisaron todas las ramas existentes de frontend y backend, además de develop/main del informe y main de la Landing Page. Los commits compartidos se contabilizan una sola vez por SHA; las fechas de la tabla corresponden a la autoría registrada por Git en UTC-5. Los merges se distinguen de los cambios individuales en el resumen.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) | GitHub User |
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Authored on (Date) | GitHub User |
 |---|---|---|---|---|---|---|
-| Startup-Chapa/backend-bicigo | feature/jwt-iam | [591f26c](https://github.com/Startup-Chapa/backend-bicigo/commit/591f26c6939ac5aadb840a36428ebc13607ff27d) | fix(Iam): resolve BCrypt namespace conflict | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
-| Startup-Chapa/backend-bicigo | feature/jwt-iam | [63311ff](https://github.com/Startup-Chapa/backend-bicigo/commit/63311ff2fa6e3c1ed55d82b25be80f913a61e8f9) | feat(Iam): add JWT authentication | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
-| Startup-Chapa/project-report | feature/chapter5-sprint-4 | [8a31b3f](https://github.com/Startup-Chapa/project-report/commit/8a31b3f3ffa3cb45439a62afa9f240eff3d8f045) | docs(sprint4): add sprint planning, backlog and implementation evidence | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
-| Startup-Chapa/project-report | main | [d679644](https://github.com/Startup-Chapa/project-report/commit/d6796445feffea4adf304fc6e38902c610e00271) | feat(README): add student outcome feats for TB2 | Sin cuerpo adicional | 26/11/2026 | Adrian5102 |
-| Startup-Chapa/project-report | main | [791e8ce](https://github.com/Startup-Chapa/project-report/commit/791e8ce5dc253f79a05231c31da7609819037337) | Correcion de la fecha en la caratula | Sin cuerpo adicional | 26/11/2026 | Adrian5102 |
-| Startup-Chapa/project-report | main | [f30e9c1](https://github.com/Startup-Chapa/project-report/commit/f30e9c1f77e6f8f003d722365f2b0a61306b4f16) | fix(conclusions): fixed minor details | Sin cuerpo adicional | 24/11/2026 | Adrian5102 |
-| Startup-Chapa/project-report | main | [8d8cac5](https://github.com/Startup-Chapa/project-report/commit/8d8cac5cea25316fd42e2228d7e1c3370179686d) | feat(conclusions): add recomendations | Sin cuerpo adicional | 24/11/2026 | Adrian5102 |
-
-Las fechas corresponden a la zona horaria de Lima, UTC-5.
+| Startup-Chapa/frontend-bicigo | main | [646727b](https://github.com/Startup-Chapa/frontend-bicigo/commit/646727b9d8a1efd38c50c94fe8b3276fe392a2f0) | Merge pull request #4 from Startup-Chapa/develop | Consultar commit enlazado | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/backend-bicigo | main | [de7ce05](https://github.com/Startup-Chapa/backend-bicigo/commit/de7ce055c3d644d6442cf8045ea94be7c50bf3c7) | Merge pull request #11 from Startup-Chapa/develop | Consultar commit enlazado | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/backend-bicigo | develop, main | [6e25df1](https://github.com/Startup-Chapa/backend-bicigo/commit/6e25df1a911a03266f579c3f4c06b1070fb93df4) | Merge pull request #10 from Startup-Chapa/feature/jwt-iam | Consultar commit enlazado | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [a9a480a](https://github.com/Startup-Chapa/backend-bicigo/commit/a9a480a442ee3058c7893047449fd3ce6c7363af) | feat:add post bicycke to this branch | Sin cuerpo adicional | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/project-report | develop | [2e5e61b](https://github.com/Startup-Chapa/project-report/commit/2e5e61be883a7f3d003b0546931d2d1a7cffffb2) | docs: update about-the-product and about-the-team videos | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | develop, main | [6ba1b25](https://github.com/Startup-Chapa/frontend-bicigo/commit/6ba1b2557fbdb937c719b42dbe38d43b55fe6e5d) | Merge pull request #3 from Startup-Chapa/feature/corrections | Consultar commit enlazado | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/project-report | develop | [e900ecd](https://github.com/Startup-Chapa/project-report/commit/e900ecd662c257c45d1da0a48187ac51a79c219d) | docs(report): update TB2 conclusions and recommendations | Sin cuerpo adicional | 02/12/2026 | Rodrigov233 |
+| Startup-Chapa/Landing-Page | main | [bd12f3c](https://github.com/Startup-Chapa/Landing-Page/commit/bd12f3c15cfb6df96b2353376defdd6c6650a01b) | feat(videos): add about the product video | Sin cuerpo adicional | 02/12/2026 | Adrian5102 |
+| Startup-Chapa/project-report | develop | [fb162fc](https://github.com/Startup-Chapa/project-report/commit/fb162fc361b62ff4d543affa944044986f040ff5) | docs: fix interviewee names in validation interviews | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [e2ef0b9](https://github.com/Startup-Chapa/frontend-bicigo/commit/e2ef0b95d5f80145de542e1d84fbfdda2207a1c5) | Merge branch 'feature/corrections' of https://github.com/Startup-Chapa/frontend-bicigo into feature/corrections | Sin cuerpo adicional | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [0c86eb9](https://github.com/Startup-Chapa/frontend-bicigo/commit/0c86eb9ddcb5bdca039c3c428ac72f25e3113f5d) | feat: add new trip wizard with station and bicycle selection | Sin cuerpo adicional | 02/12/2026 | TheEngineEdu |
+| Startup-Chapa/project-report | develop | [15b053f](https://github.com/Startup-Chapa/project-report/commit/15b053f42042a1033f226c857fbf207a33492fc6) | docs: add dario validation interview | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [6c29ac9](https://github.com/Startup-Chapa/project-report/commit/6c29ac92306cbd85a2917cf29995964e0375b0c1) | docs: add franco validation interview | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [76be669](https://github.com/Startup-Chapa/project-report/commit/76be6694d7f13847b2eb3eacefda040d6d619832) | docs: add eduardo validation interview | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [c3856a9](https://github.com/Startup-Chapa/project-report/commit/c3856a97bc55c013567829774c020ca5c122af24) | docs: add luis validation interview | Sin cuerpo adicional | 02/12/2026 | JuanDPAUC |
+| Startup-Chapa/Landing-Page | main | [f63e066](https://github.com/Startup-Chapa/Landing-Page/commit/f63e06638bae7a66bb4203feceb77bf40dfd9347) | feat(videos): add about the team video | Sin cuerpo adicional | 02/12/2026 | Adrian5102 |
+| Startup-Chapa/backend-bicigo | develop, main | [91c5bb5](https://github.com/Startup-Chapa/backend-bicigo/commit/91c5bb52a29bfcc349dbe6112527e88e9ffc85ae) | feat(IAM): add BCrypt hashing, role validation and JWT authorization | Consultar commit enlazado | 01/12/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | develop, main | [85e642b](https://github.com/Startup-Chapa/frontend-bicigo/commit/85e642b0561852a15ab05db26e1aae26e97a4c82) | Merge branch 'feature/corrections' | Consultar commit enlazado | 29/11/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [a017b79](https://github.com/Startup-Chapa/frontend-bicigo/commit/a017b7900623beb7e54497c42e79ff0ead4485a1) | feat:config jwt steps for iam | Sin cuerpo adicional | 29/11/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [516de72](https://github.com/Startup-Chapa/frontend-bicigo/commit/516de72246740a56681573d28ad8bdae514bb09f) | feat:add jwt to iam config | Sin cuerpo adicional | 29/11/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [6a31884](https://github.com/Startup-Chapa/frontend-bicigo/commit/6a31884b6f40f913bda06941c45e0b5a4df6d380) | fix: firebase settings update | Sin cuerpo adicional | 29/11/2026 | TheEngineEdu |
+| Startup-Chapa/backend-bicigo | develop, main | [8872e92](https://github.com/Startup-Chapa/backend-bicigo/commit/8872e92e20b074fd27698ddc953a527cce20bb8a) | Merge pull request #9 from Startup-Chapa/feature/jwt-iam | Consultar commit enlazado | 29/11/2026 | TheEngineEdu |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [ac2acde](https://github.com/Startup-Chapa/backend-bicigo/commit/ac2acdead5ae4fdfc33745943301d6284eda9360) | fix:add jwt for execution backend | Sin cuerpo adicional | 28/11/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [372b3bd](https://github.com/Startup-Chapa/project-report/commit/372b3bd1804b5ba37d3dfc6e9059071778613712) | docs(sprint4): reconcile backlog status and Trello review evidence | Sin cuerpo adicional | 28/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [0875381](https://github.com/Startup-Chapa/project-report/commit/0875381b89b720a9bc839b594560baf3e0199ba2) | docs(sprint4): add team collaboration evidence and contribution analysis | Sin cuerpo adicional | 28/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [bcd1170](https://github.com/Startup-Chapa/project-report/commit/bcd1170625fee1eb950f1a9df1e69e79aaa97f31) | docs(sprint4): add deployment evidence and build verification | Sin cuerpo adicional | 28/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [546b666](https://github.com/Startup-Chapa/project-report/commit/546b6660aeb7c2126275251529cc3ffcd5b5adca) | docs(sprint4): add execution evidence and integration test results | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [ff140da](https://github.com/Startup-Chapa/backend-bicigo/commit/ff140daf423d3ecd89cdefe70c8e0e3178f04c96) | feat(Iam): keep JWT simple without password hashing | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [0067b7f](https://github.com/Startup-Chapa/project-report/commit/0067b7f350c79b615dcf56551a56d6e74b85b5d5) | fix(readme): render class diagrams inline | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [091a849](https://github.com/Startup-Chapa/project-report/commit/091a849601ef6457fbd283470074f60e722cda34) | fix(chapter4): render class diagrams inline and normalize trip path | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [708ba64](https://github.com/Startup-Chapa/backend-bicigo/commit/708ba6475349a985cdfa6763bd40170c7f0e9e8a) | chore(local): use local MySQL connection | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [c4b5a57](https://github.com/Startup-Chapa/backend-bicigo/commit/c4b5a573e297c7890331b1b1edadbe4fc15da51c) | chore(EFC): use migrations only and regenerate initial migration | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
+| Startup-Chapa/project-report | develop | [8c34033](https://github.com/Startup-Chapa/project-report/commit/8c34033a76dba7bbcb120c58e4fb9585941fadb8) | fix(readme): repair missing image links and chapter navigation | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [e49bff9](https://github.com/Startup-Chapa/project-report/commit/e49bff98962b9b739cadd4d0968d71d174c892c3) | docs(chapter5): synchronize sprint 4 and restore image references | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | develop | [050f91c](https://github.com/Startup-Chapa/project-report/commit/050f91cd74c3f1b6e6d8304308b515f08f0f6271) | merge(sprint4): integrate sprint 4 documentation into develop | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | feature/chapter5-sprint-4, develop | [0f6e382](https://github.com/Startup-Chapa/project-report/commit/0f6e38238cf51a32911d076f247fe79ae4360b9b) | docs(sprint4): update planning, backlog, development and REST service evidence | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/project-report | feature/chapter5-sprint-4, develop | [8a31b3f](https://github.com/Startup-Chapa/project-report/commit/8a31b3f3ffa3cb45439a62afa9f240eff3d8f045) | docs(sprint4): add sprint planning, backlog and implementation evidence | Sin cuerpo adicional | 27/11/2026 | Rodrigov233 |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [591f26c](https://github.com/Startup-Chapa/backend-bicigo/commit/591f26c6939ac5aadb840a36428ebc13607ff27d) | fix(Iam): resolve BCrypt namespace conflict | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
+| Startup-Chapa/backend-bicigo | feature/jwt-iam, develop, main | [63311ff](https://github.com/Startup-Chapa/backend-bicigo/commit/63311ff2fa6e3c1ed55d82b25be80f913a61e8f9) | feat(Iam): add JWT authentication | Sin cuerpo adicional | 27/11/2026 | JuanDPAUC |
+| Startup-Chapa/frontend-bicigo | feature/corrections, develop, main | [b9e9646](https://github.com/Startup-Chapa/frontend-bicigo/commit/b9e96460d1596bf11b0a8113a1caf32ffad6163a) | feat:Resolving some internal problems | Sin cuerpo adicional | 26/11/2026 | TheEngineEdu |
+| Startup-Chapa/project-report | main, develop | [d679644](https://github.com/Startup-Chapa/project-report/commit/d6796445feffea4adf304fc6e38902c610e00271) | feat(README): add student outcome feats for TB2 | Sin cuerpo adicional | 26/11/2026 | Adrian5102 |
+| Startup-Chapa/project-report | main, develop | [791e8ce](https://github.com/Startup-Chapa/project-report/commit/791e8ce5dc253f79a05231c31da7609819037337) | Correcion de la fecha en la caratula | Sin cuerpo adicional | 26/11/2026 | Adrian5102 |
+| Startup-Chapa/project-report | main, develop | [f30e9c1](https://github.com/Startup-Chapa/project-report/commit/f30e9c1f77e6f8f003d722365f2b0a61306b4f16) | fix(conclusions): fixed minor details | Sin cuerpo adicional | 24/11/2026 | Adrian5102 |
+| Startup-Chapa/project-report | main, develop | [8d8cac5](https://github.com/Startup-Chapa/project-report/commit/8d8cac5cea25316fd42e2228d7e1c3370179686d) | feat(conclusions): add recomendations | Sin cuerpo adicional | 24/11/2026 | Adrian5102 |
 
 **Backend Development: JWT Authentication**
 
@@ -1380,7 +1415,7 @@ El commit 63311ff incorpora mecanismos de autenticación mediante JSON Web Token
 
 El commit 591f26c corrige un conflicto de namespace relacionado con BCrypt, complementando la implementación inicial de autenticación.
 
-Estos cambios se encuentran en la rama feature/jwt-iam. Su presencia en dicha rama no acredita todavía su integración en main ni su despliegue en Railway.
+Estos cambios se originaron en feature/jwt-iam y forman parte del historial integrado en develop y main al 02/12/2026. La revisión posterior incorpora autorización JWT y BCrypt; el despliegue en Railway requiere verificación independiente.
 
 **Authentication Architecture**
 
@@ -1399,29 +1434,46 @@ flowchart TD
 
 *Figura: representación conceptual de los componentes de autenticación incorporados en la rama feature/jwt-iam.*
 
+**Updated Frontend and Backend Development Evidence (02/12/2026)**
+
+| Component | Verified change | Evidence |
+|---|---|---|
+| Frontend — Billing / Trip | Correcciones en stores, adaptadores, rutas y vista del mapa de viajes. | [b9e9646](https://github.com/Startup-Chapa/frontend-bicigo/commit/b9e96460d1596bf11b0a8113a1caf32ffad6163a) |
+| Frontend — Firebase | Actualización de la configuración de hosting. | [6a31884](https://github.com/Startup-Chapa/frontend-bicigo/commit/6a31884b6f40f913bda06941c45e0b5a4df6d380) |
+| Frontend — IAM | Configuración JWT en el cliente API, adaptador IAM y store de autenticación. | [516de72](https://github.com/Startup-Chapa/frontend-bicigo/commit/516de72246740a56681573d28ad8bdae514bb09f), [a017b79](https://github.com/Startup-Chapa/frontend-bicigo/commit/a017b7900623beb7e54497c42e79ff0ead4485a1) |
+| Frontend — Fleet / Trip | Nuevo asistente de alquiler, selección de estación y bicicleta, rutas y traducciones ES/EN. | [0c86eb9](https://github.com/Startup-Chapa/frontend-bicigo/commit/0c86eb9ddcb5bdca039c3c428ac72f25e3113f5d) |
+| Backend — EF Core | Regeneración de migración inicial; Program.cs en main utiliza Database.Migrate(). | [c4b5a57](https://github.com/Startup-Chapa/backend-bicigo/commit/c4b5a573e297c7890331b1b1edadbe4fc15da51c), [Program.cs](https://github.com/Startup-Chapa/backend-bicigo/blob/de7ce055c3d644d6442cf8045ea94be7c50bf3c7/backend-bicigo/Program.cs) |
+| Backend — IAM | Tras una simplificación temporal de JWT, se incorpora BCrypt, validación de roles y autorización JWT en la revisión del 01/12. | [ff140da](https://github.com/Startup-Chapa/backend-bicigo/commit/ff140daf423d3ecd89cdefe70c8e0e3178f04c96), [91c5bb5](https://github.com/Startup-Chapa/backend-bicigo/commit/91c5bb52a29bfcc349dbe6112527e88e9ffc85ae) |
+| Backend — Fleet | Incorporación de operación POST en BicyclesController. | [a9a480a](https://github.com/Startup-Chapa/backend-bicigo/commit/a9a480a442ee3058c7893047449fd3ce6c7363af) |
+
+Los enlaces son evidencia directa de desarrollo. Las capturas anteriores se conservan como evidencia histórica; la ejecución de la revisión actual requiere nuevas pruebas y capturas.
+
 **Development Contribution Summary**
 
-| Team Member | GitHub Username | Identified Commits |
-|---|---|---:|
-| Adrian Armestar | Adrian5102 | 4 |
-| Juan David Ayllon | JuanDPAUC | 2 |
-| Rodrigo Velasquez | Rodrigov233 | 1 |
-| Eduardo Aguirre | TheEngineEdu | 0 |
-| José María Franco | VoltTrd | 0 |
-| **Total** | | **7** |
+| Team Member | GitHub Username | Frontend | Backend | Project Report | Landing Page | Changes (non-merge) | Merges | Total |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Adrian Armestar | Adrian5102 | 0 | 0 | 4 | 2 | 6 | 0 | 6 |
+| Eduardo Aguirre | TheEngineEdu | 6 | 4 | 0 | 0 | 4 | 6 | 10 |
+| José María Franco | VoltTrd | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Juan David Ayllon | JuanDPAUC | 3 | 7 | 6 | 0 | 15 | 1 | 16 |
+| Rodrigo Velasquez | Rodrigov233 | 0 | 0 | 12 | 0 | 11 | 1 | 12 |
+| **Total** | | 9 | 11 | 22 | 2 | 36 | 8 | **44** |
 
-El registro corresponde exclusivamente a los commits identificados en las ramas consultadas durante el periodo de revisión. No representa la totalidad de las actividades académicas, reuniones, pruebas o cambios locales efectuados por los integrantes.
+Los 20 commits de frontend y backend comprenden 13 cambios individuales y 7 merges. El conteo no mide horas trabajadas, complejidad, pruebas, reuniones ni contribuciones locales no publicadas. Los commits de documentación posteriores a este corte no forman parte del recuento.
 
 **Pull Request Review**
 
-La revisión de los Pull Requests disponibles en los cuatro repositorios no identificó registros creados o actualizados durante el periodo consultado del Sprint 4.
+Se verificaron cinco Pull Requests técnicos fusionados durante el periodo en horario de Lima. Los PR del 12/11 en Lima no se incluyen en el Sprint 4.
 
-| Repository | Pull Requests in Reviewed Period | Evidence Link |
-|---|---:|---|
-| frontend-bicigo | 0 | [Pull Requests](https://github.com/Startup-Chapa/frontend-bicigo/pulls?q=is%3Apr) |
-| backend-bicigo | 0 | [Pull Requests](https://github.com/Startup-Chapa/backend-bicigo/pulls?q=is%3Apr) |
-| Landing-Page | 0 | [Pull Requests](https://github.com/Startup-Chapa/Landing-Page/pulls?q=is%3Apr) |
-| project-report | 0 | [Pull Requests](https://github.com/Startup-Chapa/project-report/pulls?q=is%3Apr) |
+| Repository | Pull Request | Source → Target | Merged on (Lima) | GitHub User |
+|---|---|---|---|---|
+| backend-bicigo | [#9](https://github.com/Startup-Chapa/backend-bicigo/pull/9) | feature/jwt-iam → develop | 29/11/2026 | TheEngineEdu |
+| backend-bicigo | [#10](https://github.com/Startup-Chapa/backend-bicigo/pull/10) | feature/jwt-iam → develop | 02/12/2026 | TheEngineEdu |
+| backend-bicigo | [#11](https://github.com/Startup-Chapa/backend-bicigo/pull/11) | develop → main | 02/12/2026 | TheEngineEdu |
+| frontend-bicigo | [#3](https://github.com/Startup-Chapa/frontend-bicigo/pull/3) | feature/corrections → develop | 02/12/2026 | TheEngineEdu |
+| frontend-bicigo | [#4](https://github.com/Startup-Chapa/frontend-bicigo/pull/4) | develop → main | 02/12/2026 | TheEngineEdu |
+
+La integración en main se acredita por los PR y el historial de commits; no constituye evidencia de un despliegue exitoso ni de pruebas funcionales aprobadas.
 
 **GitHub Development Evidence**
 
@@ -1446,6 +1498,8 @@ La revisión de los Pull Requests disponibles en los cuatro repositorios no iden
 - [Backend JWT implementation](https://github.com/Startup-Chapa/backend-bicigo/tree/feature/jwt-iam)
 - [Backend JWT commit history](https://github.com/Startup-Chapa/backend-bicigo/commits/feature/jwt-iam/)
 - [Frontend development history](https://github.com/Startup-Chapa/frontend-bicigo/commits/develop/)
+- [Frontend main commit history](https://github.com/Startup-Chapa/frontend-bicigo/commits/main/)
+- [Backend main commit history](https://github.com/Startup-Chapa/backend-bicigo/commits/main/)
 - [Sprint 4 documentation history](https://github.com/Startup-Chapa/project-report/commits/feature/chapter5-sprint-4/)
 
 El historial permite mantener la trazabilidad de los cambios técnicos y documentales del Sprint 4. La validación de su funcionamiento se desarrolla en Execution Evidence for Sprint Review.
@@ -1808,7 +1862,7 @@ Los metodos, recursos y codigos HTTP se obtuvieron mediante la revision del codi
 
 **Database Migration Observation**
 
-En la revision de Program.cs realizada el 27/11/2026, la rama main contiene Database.EnsureCreated() e instrucciones SQL de creacion de tablas. La sustitucion por Database.Migrate() constituye una actividad pendiente de acreditacion mediante el commit y las pruebas correspondientes.
+En la revisión histórica de Program.cs del 27/11/2026 se observó Database.EnsureCreated(). Al 02/12/2026 se verificó en main el uso de Database.Migrate(), relacionado con el commit [c4b5a57](https://github.com/Startup-Chapa/backend-bicigo/commit/c4b5a573e297c7890331b1b1edadbe4fc15da51c). La aplicación efectiva de la migración requiere pruebas.
 
 [Source code - Program.cs](https://github.com/Startup-Chapa/backend-bicigo/blob/main/backend-bicigo/Program.cs)
 
@@ -1998,7 +2052,7 @@ Se inspeccionaron los archivos de migración y la configuración de inicializaci
 | Migraciones aplicadas en producción | No verificadas |
 | Estado de la actividad | Pendiente de integración y validación |
 
-La existencia de archivos de migración no acredita su aplicación efectiva en producción. El mecanismo observado todavía utiliza EnsureCreated(), por lo que la transición hacia Migrate() requiere revisión, respaldo y validación previa en un entorno de pruebas.
+La existencia de archivos de migración y el uso actual de Migrate() en main no acreditan su aplicación efectiva en producción. Se requiere respaldo, revisión y validación en un entorno de pruebas.
 
 No se ejecutaron migraciones ni modificaciones sobre la base de datos de producción.
 
@@ -2142,51 +2196,47 @@ La evidencia histórica del backend muestra la participación de los cinco integ
 
 **Sprint 4 Commit Analysis**
 
-Se realizó una revisión de los commits registrados entre el 13 y el 28 de noviembre de 2026, considerando el 13 de noviembre como fecha de referencia provisional posterior al Sprint 3.
+El análisis actualizado al 02/12/2026 (03:20, Lima) considera el 13/11/2026 como inicio provisional. Comprende los historiales de frontend y backend, develop/main de Project Report y main de Landing Page. Los SHA se deduplican por repositorio y los merges se contabilizan de forma separada.
 
-El análisis comprende las siguientes ramas:
+| Team Member | GitHub Username | Frontend | Backend | Project Report | Landing Page | Changes (non-merge) | Merges | Total |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Adrian Armestar | Adrian5102 | 0 | 0 | 4 | 2 | 6 | 0 | 6 |
+| Eduardo Aguirre | TheEngineEdu | 6 | 4 | 0 | 0 | 4 | 6 | 10 |
+| José María Franco | VoltTrd | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Juan David Ayllon | JuanDPAUC | 3 | 7 | 6 | 0 | 15 | 1 | 16 |
+| Rodrigo Velasquez | Rodrigov233 | 0 | 0 | 12 | 0 | 11 | 1 | 12 |
+| **Total** | | 9 | 11 | 22 | 2 | 36 | 8 | **44** |
 
-- Project Report: develop.
-- Backend: develop y feature/jwt-iam.
-- Frontend: develop.
-- Landing Page: main.
-
-Los commits se contabilizaron una sola vez por SHA. Se identificaron 15 commits, de los cuales 14 corresponden a cambios individuales y uno a integración de ramas.
-
-| Integrante | Commits sin merges | Merges | Total |
-|---|---:|---:|---:|
-| Rodrigov233 | 8 | 1 | 9 |
-| Adrian5102 | 4 | 0 | 4 |
-| JuanDPAUC | 2 | 0 | 2 |
-| TheEngineEdu | 0 | 0 | 0 |
-| VoltTrd | 0 | 0 | 0 |
-| Total | 14 | 1 | 15 |
-
-El recuento corresponde exclusivamente a las ramas consultadas y al momento de la revisión. No constituye un inventario exhaustivo de todas las ramas ni de todas las actividades realizadas por el equipo.
+Los 20 commits de frontend y backend comprenden 13 cambios individuales y 7 merges. El conteo no mide horas trabajadas, complejidad, pruebas, reuniones ni contribuciones locales no publicadas. Los commits de documentación posteriores a este corte no forman parte del recuento.
 
 **Verified Sprint 4 Commit History**
 
+La tabla completa con los 44 commits, mensajes originales, fechas, autores, ramas y enlaces directos se encuentra en el apartado 5.2.4.4 (Development Evidence for Sprint Review). Como evidencia técnica, se destacan los 20 commits de los repositorios de aplicación:
+
 | Repository | Commit ID | Author | Contribution | Date (Lima) |
 |---|---|---|---|---|
-| Project Report | 8d8cac5 | Adrian5102 | Incorporación de recomendaciones | 24/11/2026 |
-| Project Report | f30e9c1 | Adrian5102 | Correcciones de conclusiones | 24/11/2026 |
-| Project Report | 791e8ce | Adrian5102 | Corrección de fecha en carátula | 26/11/2026 |
-| Project Report | d679644 | Adrian5102 | Student Outcomes TB2 | 26/11/2026 |
-| Backend | 63311ff | JuanDPAUC | Implementación de autenticación JWT | 27/11/2026 |
-| Backend | 591f26c | JuanDPAUC | Corrección de conflicto BCrypt | 27/11/2026 |
-| Project Report | 8a31b3f | Rodrigov233 | Documentación inicial del Sprint 4 | 27/11/2026 |
-| Project Report | 0f6e382 | Rodrigov233 | Planning, backlog y servicios REST | 27/11/2026 |
-| Project Report | 050f91c | Rodrigov233 | Integración en develop | 27/11/2026 |
-| Project Report | e49bff9 | Rodrigov233 | Sincronización del Capítulo V | 27/11/2026 |
-| Project Report | 8c34033 | Rodrigov233 | Corrección de imágenes y navegación | 27/11/2026 |
-| Project Report | 091a849 | Rodrigov233 | Corrección de diagramas del Capítulo IV | 27/11/2026 |
-| Project Report | 0067b7f | Rodrigov233 | Corrección de diagramas del README | 27/11/2026 |
-| Project Report | 546b666 | Rodrigov233 | Execution Evidence y resultados de pruebas | 27/11/2026 |
-| Project Report | bcd1170 | Rodrigov233 | Deployment Evidence y compilación | 28/11/2026 |
+| frontend-bicigo | [646727b](https://github.com/Startup-Chapa/frontend-bicigo/commit/646727b9d8a1efd38c50c94fe8b3276fe392a2f0) | TheEngineEdu | Merge pull request #4 from Startup-Chapa/develop | 02/12/2026 |
+| backend-bicigo | [de7ce05](https://github.com/Startup-Chapa/backend-bicigo/commit/de7ce055c3d644d6442cf8045ea94be7c50bf3c7) | TheEngineEdu | Merge pull request #11 from Startup-Chapa/develop | 02/12/2026 |
+| backend-bicigo | [6e25df1](https://github.com/Startup-Chapa/backend-bicigo/commit/6e25df1a911a03266f579c3f4c06b1070fb93df4) | TheEngineEdu | Merge pull request #10 from Startup-Chapa/feature/jwt-iam | 02/12/2026 |
+| backend-bicigo | [a9a480a](https://github.com/Startup-Chapa/backend-bicigo/commit/a9a480a442ee3058c7893047449fd3ce6c7363af) | TheEngineEdu | feat:add post bicycke to this branch | 02/12/2026 |
+| frontend-bicigo | [6ba1b25](https://github.com/Startup-Chapa/frontend-bicigo/commit/6ba1b2557fbdb937c719b42dbe38d43b55fe6e5d) | TheEngineEdu | Merge pull request #3 from Startup-Chapa/feature/corrections | 02/12/2026 |
+| frontend-bicigo | [e2ef0b9](https://github.com/Startup-Chapa/frontend-bicigo/commit/e2ef0b95d5f80145de542e1d84fbfdda2207a1c5) | TheEngineEdu | Merge branch 'feature/corrections' of https://github.com/Startup-Chapa/frontend-bicigo into feature/corrections | 02/12/2026 |
+| frontend-bicigo | [0c86eb9](https://github.com/Startup-Chapa/frontend-bicigo/commit/0c86eb9ddcb5bdca039c3c428ac72f25e3113f5d) | TheEngineEdu | feat: add new trip wizard with station and bicycle selection | 02/12/2026 |
+| backend-bicigo | [91c5bb5](https://github.com/Startup-Chapa/backend-bicigo/commit/91c5bb52a29bfcc349dbe6112527e88e9ffc85ae) | JuanDPAUC | feat(IAM): add BCrypt hashing, role validation and JWT authorization | 01/12/2026 |
+| frontend-bicigo | [85e642b](https://github.com/Startup-Chapa/frontend-bicigo/commit/85e642b0561852a15ab05db26e1aae26e97a4c82) | JuanDPAUC | Merge branch 'feature/corrections' | 29/11/2026 |
+| frontend-bicigo | [a017b79](https://github.com/Startup-Chapa/frontend-bicigo/commit/a017b7900623beb7e54497c42e79ff0ead4485a1) | JuanDPAUC | feat:config jwt steps for iam | 29/11/2026 |
+| frontend-bicigo | [516de72](https://github.com/Startup-Chapa/frontend-bicigo/commit/516de72246740a56681573d28ad8bdae514bb09f) | JuanDPAUC | feat:add jwt to iam config | 29/11/2026 |
+| frontend-bicigo | [6a31884](https://github.com/Startup-Chapa/frontend-bicigo/commit/6a31884b6f40f913bda06941c45e0b5a4df6d380) | TheEngineEdu | fix: firebase settings update | 29/11/2026 |
+| backend-bicigo | [8872e92](https://github.com/Startup-Chapa/backend-bicigo/commit/8872e92e20b074fd27698ddc953a527cce20bb8a) | TheEngineEdu | Merge pull request #9 from Startup-Chapa/feature/jwt-iam | 29/11/2026 |
+| backend-bicigo | [ac2acde](https://github.com/Startup-Chapa/backend-bicigo/commit/ac2acdead5ae4fdfc33745943301d6284eda9360) | JuanDPAUC | fix:add jwt for execution backend | 28/11/2026 |
+| backend-bicigo | [ff140da](https://github.com/Startup-Chapa/backend-bicigo/commit/ff140daf423d3ecd89cdefe70c8e0e3178f04c96) | JuanDPAUC | feat(Iam): keep JWT simple without password hashing | 27/11/2026 |
+| backend-bicigo | [708ba64](https://github.com/Startup-Chapa/backend-bicigo/commit/708ba6475349a985cdfa6763bd40170c7f0e9e8a) | JuanDPAUC | chore(local): use local MySQL connection | 27/11/2026 |
+| backend-bicigo | [c4b5a57](https://github.com/Startup-Chapa/backend-bicigo/commit/c4b5a573e297c7890331b1b1edadbe4fc15da51c) | JuanDPAUC | chore(EFC): use migrations only and regenerate initial migration | 27/11/2026 |
+| backend-bicigo | [591f26c](https://github.com/Startup-Chapa/backend-bicigo/commit/591f26c6939ac5aadb840a36428ebc13607ff27d) | JuanDPAUC | fix(Iam): resolve BCrypt namespace conflict | 27/11/2026 |
+| backend-bicigo | [63311ff](https://github.com/Startup-Chapa/backend-bicigo/commit/63311ff2fa6e3c1ed55d82b25be80f913a61e8f9) | JuanDPAUC | feat(Iam): add JWT authentication | 27/11/2026 |
+| frontend-bicigo | [b9e9646](https://github.com/Startup-Chapa/frontend-bicigo/commit/b9e96460d1596bf11b0a8113a1caf32ffad6163a) | TheEngineEdu | feat:Resolving some internal problems | 26/11/2026 |
 
-La autoría indicada corresponde a las cuentas registradas por GitHub. Se utilizaron herramientas de asistencia de IA para apoyar la elaboración y corrección de la documentación.
-
-Los cambios de autenticación JWT se encuentran en feature/jwt-iam. Su integración en develop y su publicación en producción no se consideran verificadas.
+La autoría indicada corresponde a las cuentas registradas por GitHub. Se utilizaron herramientas de asistencia de IA para apoyar la elaboración y corrección de la documentación. La integración en main de frontend y backend está verificada; el despliegue de esta revisión y las pruebas funcionales siguen pendientes de revalidación.
 
 **Collaboration and Task Management**
 
