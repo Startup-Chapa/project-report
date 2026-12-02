@@ -4706,6 +4706,20 @@ Si pudieras cambiar o agregar una sola cosa a la aplicación para que fuera más
 
 *Resumen de apreciaciones:* El entrevistado indicó que se moviliza habitualmente en bus, combi o tren y recurre a la bicicleta sobre todo en tramos cortos o cuando hay ciclovía. Valoró positivamente que BiciGo esté pensada para trayectos rápidos en Lima y que permita crear una cuenta, ubicar bike points, desbloquear una unidad, seguir el recorrido con tarifas o planes, devolverla en un punto autorizado y reportar fallas; el ingreso del origen y el destino le pareció directo y rápido, y la tarifa estimada previa útil para cuidar su presupuesto. Señaló que solicitar la bicicleta desde la app da más confianza que improvisar en la calle porque el alquiler queda registrado y existe control de mantenimiento, aunque la seguridad sigue dependiendo de la zona, la hora y las ciclovías. La usaría en su día a día para ir a clases, dar vueltas rápidas y moverse en horas punta cuando el taxi sale caro para pocas cuadras; entre las barreras mencionó la falta de bicis o estacionamiento cerca del origen y destino, quedarse sin internet, las opciones de pago, una ruta insegura y zonas aún no cubiertas. Como mejora propuso compartir el viaje en tiempo real, dividir la tarifa entre acompañantes e incluir lugares útiles en el mapa, como cafés, parques y puntos de encuentro.
 
+#### Entrevista 4
+
+| Campo | Detalle |
+|---|---|
+| Entrevistado | Eduardo Taza Ciray |
+| Segmento | Estudiante universitario de ingeniería de 20 años con desplazamientos entre clases y zonas comerciales de Surco |
+| Entrevistador | Eduardo Manuel Aguirre Ramos |
+| Video | [Ver entrevista en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a860_upc_edu_pe/IQDPYA9DDA13TbsPi-4eTuBtAbgT19KG-sCtKvF_JgaVu48?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aTanzo) |
+| Tiempo | 00:00–14:42 (14 min 42 s) |
+
+![Imagen 2. Evidencia de la entrevista de validación de BiciGO](./Resources/chapter5/entrevista-validacion4.png)
+
+*Resumen de apreciaciones:* El entrevistado, estudiante universitario de 20 años, señaló que se moviliza casi siempre en bus o combi y que dejó de llevar su bicicleta luego de que le robaran una llanta en un estacionamiento externo. Destacó como aspectos positivos una interfaz limpia, elegante y funcional, la posibilidad de ubicar bike points en tiempo real, desbloquear desde el celular, realizar viajes punto a punto con cobro por uso y reportar fallas mecánicas, además de definir origen y destino sin pasos innecesarios. Consideró muy útil conocer la tarifa estimada antes de iniciar porque le permite calcular si le conviene frente a otras opciones dentro de su presupuesto de estudiante, y mostró interés en un medio pasaje universitario. Le dio más tranquilidad pedir la bicicleta por la app que alquilar en la calle, donde no se sabe si los frenos responden y se deben dejar documentos, por la trazabilidad del viaje y el respaldo ante inconvenientes; reconoció, sin embargo, que la seguridad vial depende de la ciclovía de la zona. La usaría en horas punta entre clases, para sacar copias, almorzar fuera del campus o conectar con el tren o corredor. Entre las barreras señaló la ausencia de bike points cerca de la universidad o el paradero, un consumo elevado de batería o fallos al escanear el desbloqueo y que no se acepten billetes digitales. Sugirió rutas grupales con compañeros de clase, puntos con varias bicis disponibles y descuentos o minutos extras vinculados al correo institucional universitario.
+
 ### 5.3.3. Evaluaciones según heurísticas.
  
 | Campo | Detalle |
