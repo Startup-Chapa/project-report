@@ -1,51 +1,42 @@
 # Conclusiones y recomendaciones
 
 ## Conclusiones
-Conclusiones Generales del Proyecto
-Validación del Problema de Movilidad Urbana:
 
-El análisis del problema de transporte en distritos de alto flujo (como San Isidro, Miraflores y Surco) confirmó la necesidad crítica de soluciones de micro-movilidad en el tramo de "última milla". La dependencia del transporte tradicional e informal genera congestión y altos costos para los usuarios, respaldando la propuesta de valor de biciGO como una alternativa rápida, económica y sostenible.
+- **Validación de la problemática y propuesta de valor:** A lo largo del desarrollo de BiciGo, identificamos la necesidad de contar con alternativas de movilidad urbana que permitan a los estudiantes, trabajadores y ciudadanos realizar desplazamientos cortos de manera práctica, accesible y sostenible. Las entrevistas realizadas permitieron reconocer que la congestión vehicular, los costos de transporte y la pérdida de tiempo representan factores relevantes para nuestros segmentos objetivo, respaldando la pertinencia de nuestra propuesta.
 
-Diseño de Propuesta Centrado en el Usuario:
+- **Integración del frontend y backend:** Durante el Sprint 4, logramos avanzar en la integración de la aplicación web con los servicios RESTful del backend, reemplazando progresivamente los datos simulados utilizados en entregas anteriores por información obtenida de los servicios desplegados. Esto representó un avance significativo en la evolución del producto, permitiendo una mayor comunicación entre los diferentes módulos y acercándonos a una solución funcional.
 
-A través de herramientas metodológicas como la User Task Matrix, Journey Mapping y Empathy Mapping, se logró comprender a detalle el comportamiento de los perfiles B2C (usuarios frecuentes y transeúntes ocasionales). Esto permitió estructurar requisitos claros enfocados en la predictibilidad de tarifas, la facilidad de uso y la reducción de tiempos de espera.
+- **Aplicación de una arquitectura de software escalable:** La implementación de Domain-Driven Design (DDD) permitió organizar el sistema mediante los Bounded Contexts de IAM, Trip Management, Billing & Subscription, Fleet & Station Management y Maintenance. Esta distribución facilitó la separación de responsabilidades, el desarrollo colaborativo y el mantenimiento del código, estableciendo una base arquitectónica que permite incorporar nuevas funcionalidades en futuras versiones.
 
-Publicación Exitosa de la Landing Page:
+- **Mejora de la persistencia y gestión de datos:** La incorporación de migraciones mediante Entity Framework Core, en reemplazo del mecanismo personalizado de creación de tablas, permitió mejorar la gestión de la estructura de la base de datos MySQL. Asimismo, el despliegue del backend en Railway y del frontend mediante Firebase Hosting representó una etapa importante para disponer de entornos accesibles y facilitar la integración de los componentes del sistema.
 
-Se logró desplegar e implementar la Landing Page oficial como primer entregable del proyecto. Esta plataforma estática/responsive cumple con comunicar de manera clara la propuesta de valor, el funcionamiento del servicio (Busca, Escanea, Muévete, Devuelve), las tarifas transparentes y el canal de contacto para la captación inicial de usuarios.
+- **Validación de la experiencia del usuario:** Las entrevistas de validación permitieron identificar apreciaciones positivas relacionadas con la facilidad de navegación, la visualización de tarifas y la utilidad potencial de BiciGo para desplazamientos cotidianos. Sin embargo, también se identificaron oportunidades de mejora relacionadas con la disponibilidad de bicicletas, las opciones de pago, la navegación y la información presentada durante los recorridos. Estos resultados nos permitieron reconocer aspectos que deben seguir mejorándose antes de una implementación comercial.
 
-Retos y Desafíos en la Coordinación del Equipo:
+- **Evaluación de usabilidad y mejora continua:** Mediante las evaluaciones heurísticas, identificamos problemas relacionados con la consistencia visual, la internacionalización, la navegación responsive, la prevención de errores y la diferenciación de funcionalidades según los roles de usuario. Esta evaluación permitió reconocer las limitaciones actuales del producto y establecer prioridades para mejorar su accesibilidad, seguridad y facilidad de uso.
 
-Durante el desarrollo del proyecto se presentó cierta dificultad para coordinar los tiempos y sincronizar las entregas entre los integrantes del equipo. No obstante, mediante la organización del Sprint Backlog y el seguimiento del flujo de trabajo en Trello, se lograron redistribuir las actividades y canalizar los esfuerzos para cumplir con los entregables.
+- **Fortalecimiento del trabajo colaborativo:** La aplicación de Scrum, junto con herramientas como Trello y GitHub, permitió organizar las actividades, distribuir responsabilidades y realizar un seguimiento del progreso durante los cuatro Sprints. A pesar de las dificultades de coordinación e integración presentadas durante el desarrollo, el equipo logró adaptar su planificación y atender las observaciones realizadas en las entregas anteriores, fortaleciendo sus competencias técnicas, comunicativas y de liderazgo colaborativo.
 
-Avances y Adaptabilidad en el Frontend:
-
-Se registraron avances significativos en la maquetación y estructura del frontend, aplicando de forma rigurosa el sistema de diseño (tokens de color #7BC617 y #263238, fuentes Poppins/Inter y principios de accesibilidad). La experiencia visual se adaptó de forma responsive para asegurar que tanto la versión móvil como la de escritorio mantengan coherencia visual y usabilidad.
-
-Dificultad de Implementación y Fricción en el Flujo Principal de Bicicletas:
-
-Se identificó una complejidad considerable al diseñar e implementar el flujo principal de alquiler y la interacción del usuario con las bicicletas (localización por GPS, escaneo QR del candado y finalización en BikePoints). Esta etapa genera fricción operativa debido a problemas potenciales como fallas de conexion con otras bounded context y por potenciales criticos a no ser lanzado el programa, se tuvo que suspeder ese apartado y por ello tambien la logica de bicigo.
+- **Consolidación de la propuesta tecnológica:** Con la entrega final del TB2, BiciGo representa una propuesta tecnológica con potencial para contribuir a la movilidad sostenible en Lima Metropolitana. El desarrollo de la Landing Page, la aplicación web, los servicios RESTful y la documentación del proyecto permitió transformar una problemática identificada en una solución de software con funcionalidades implementadas. No obstante, reconocemos que todavía existen aspectos técnicos y operativos que requieren validación adicional antes de su lanzamiento comercial.
 
 ## Recomendaciones
-Conectar la aplicación web con el backend real:
 
-El backend funciona correctamente en producción pero varias pantallas del frontend aún usan datos simulados. Se recomienda conectar ambas para que el usuario pueda alquilar una bicicleta, pagar y reportar incidencias de verdad.
+- **Fortalecer la seguridad de la aplicación:** Se recomienda continuar mejorando los mecanismos de autenticación y autorización, estableciendo permisos específicos para usuarios, administradores y personal de mantenimiento. Asimismo, resulta importante implementar procesos seguros para la modificación de contraseñas, protección de datos personales y acceso a los recursos del backend.
 
-Completar el inicio de sesión y la recuperación de cuenta:
+- **Completar la validación del flujo de alquiler:** Se recomienda realizar pruebas integrales del proceso de localización de bicicletas, inicio del alquiler, validación mediante códigos QR, seguimiento del recorrido, cálculo de tarifas y devolución en estaciones autorizadas. Estas pruebas permitirán identificar posibles inconsistencias entre los Bounded Contexts y mejorar la confiabilidad del servicio.
 
-El backend solo permite registrar usuarios y buscarlos por correo, sin recuperación de contraseña. Se recomienda terminar esta parte pues sirve para proteger los datos de las cuentas, como los pagos y/o viajes.
+- **Mejorar la experiencia de usuario y accesibilidad:** Se recomienda atender prioritariamente los problemas identificados durante las evaluaciones heurísticas, especialmente aquellos de mayor severidad. Entre las principales mejoras se encuentran la optimización de la navegación en dispositivos móviles, la consistencia de los componentes visuales, la implementación completa de las traducciones al español e inglés y la presentación de mensajes claros de validación y confirmación.
 
-Corregir los problemas más graves de la evaluación heurística:
+- **Implementar pruebas automatizadas:** Se recomienda incorporar pruebas unitarias, de integración y de extremo a extremo para verificar el correcto funcionamiento de las funcionalidades del sistema. También sería conveniente establecer procesos de integración y despliegue continuo (CI/CD), con el propósito de detectar errores oportunamente y reducir los riesgos asociados a futuras actualizaciones.
 
-Se recomienda solucionar el botón "Generar datos aleatorios" involucrados al momento de insertar un método de pago, asi como la separación entre usuario y administrador en la gestión de bicicletas, el cambio seguro de contraseña y la mezcla de inglés y español puesto que son los que más afectan a la confianza del usuario así como el uso básico de la app.
+- **Fortalecer la gestión de pagos y suscripciones:** Se recomienda integrar y validar una pasarela de pagos segura que permita gestionar transacciones reales, recargas de saldo y suscripciones. Además, se deberán contemplar mecanismos para manejar pagos rechazados, cancelaciones y posibles inconsistencias en los cobros.
 
-Transparencia en los gastos de los planes:
+- **Optimizar la infraestructura y persistencia de datos:** Se recomienda establecer mecanismos de monitoreo del backend, copias de seguridad periódicas de la base de datos y procedimientos de recuperación ante fallos. Asimismo, se deberá evaluar el rendimiento de los servicios desplegados en Railway y Firebase Hosting ante un incremento progresivo de usuarios.
 
-El usuario no puede comparar objetivamente el Plan Tarifa con la Suscripción Pro porque no ve el precio por viaje. Se recomienda mostrar mensualmente cuánto ahorraría con el plan Pro de manera que sirva como ayuda al momento de decidir si vale la pena cambiar de plan.
+- **Ampliar las entrevistas y pruebas con usuarios:** Se recomienda realizar nuevas sesiones de validación con una mayor cantidad de participantes pertenecientes a los segmentos objetivo. Esto permitirá obtener información adicional sobre la facilidad de uso, la disposición de pago, la frecuencia de utilización del servicio y las funcionalidades que generan mayor valor para los usuarios.
 
-Elegir un solo entorno de producción para cuidar la base de datos:
+- **Establecer alianzas estratégicas:** Se recomienda evaluar posibles convenios con universidades, municipalidades, empresas y establecimientos comerciales para implementar BikePoints en zonas estratégicas de Lima Metropolitana. Estas alianzas permitirían facilitar el acceso al servicio, ampliar progresivamente su cobertura y evaluar la viabilidad operativa del modelo de negocio.
 
-Hay una base de datos activa en Railway y otra detenida en Azure. Se recomienda quedarse con una y usar migraciones para cambiar tablas de manera que una modificación no ponga en riesgo los datos reales.
+- **Mantener una cultura de mejora continua:** Se recomienda conservar las buenas prácticas de desarrollo, documentación, control de versiones y planificación ágil empleadas durante el proyecto. La actualización constante del Product Backlog y la incorporación de retroalimentación de los usuarios permitirán orientar las futuras versiones de BiciGo hacia las necesidades reales del mercado.
 
 # Bibliografía
 
