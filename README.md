@@ -4696,7 +4696,7 @@ Si pudieras cambiar o agregar una sola cosa a la aplicación para que fuera más
 
 | Campo | Detalle |
 |---|---|
-| Entrevistado | Luis Camero (Luis Matías Gamero Miranda en la transcripción) |
+| Entrevistado | Lui Gamero |
 | Segmento | Usuario de movilidad urbana con trayectos cortos y cotidianos que busca evitar el tráfico y el taxi |
 | Entrevistador | Eduardo Manuel Aguirre Ramos |
 | Video | [Ver entrevista en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a860_upc_edu_pe/IQCk_WspUHNsSbAQVXsBC_CpAfCM9x2mMfreEPILx-pht3o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ngosf6) |
@@ -4710,7 +4710,7 @@ Si pudieras cambiar o agregar una sola cosa a la aplicación para que fuera más
 
 | Campo | Detalle |
 |---|---|
-| Entrevistado | Eduardo Taza Ciray |
+| Entrevistado | Eduardo Taza Curay |
 | Segmento | Estudiante universitario de ingeniería de 20 años con desplazamientos entre clases y zonas comerciales de Surco |
 | Entrevistador | Eduardo Manuel Aguirre Ramos |
 | Video | [Ver entrevista en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a860_upc_edu_pe/IQDPYA9DDA13TbsPi-4eTuBtAbgT19KG-sCtKvF_JgaVu48?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aTanzo) |
