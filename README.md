@@ -5034,7 +5034,7 @@ Usar un placeholder descriptivo del ámbito de búsqueda (por ejemplo, "Buscar e
 
 El video de presentación del producto biciGO resume la propuesta de valor, los principales flujos de la aplicación web y el estado de la implementación alcanzado durante los Sprints del proyecto.
 
-- **Enlace:** [https://youtu.be/V5GNY8Vs4wA](https://youtu.be/V5GNY8Vs4wA)
+- **Enlace:** [https://www.youtube.com/watch?v=Bd1MtaMU-5U](https://www.youtube.com/watch?v=Bd1MtaMU-5U)
 
 ![Portada del video About-the-Product de biciGO](./Resources/chapter5/about-the-product.png)
 
@@ -5081,5 +5081,10 @@ Ortega, R., Chavez, H. & Borja, M. (2026). Una ciudad desigual: ¿cómo afecta e
 # Anexos
 En esta sección se presentan los enlaces a los recursos de diseño, presentaciones de equipo y entornos desplegados para el proyecto:
 
-Video About the Team: https://youtu.be/-nA2OtuzVRQ
-**Enlace:** [https://youtu.be/-nA2OtuzVRQ](https://youtu.be/-nA2OtuzVRQ)
+### Video About-the-Team
+
+- **Enlace:** [https://www.youtube.com/watch?v=FyEZPN02-Fw](https://www.youtube.com/watch?v=FyEZPN02-Fw)
+
+![Portada del video About-the-Team de biciGO](./Resources/chapter5/about-the-team.png)
+
+*Figura: portada del video About-the-Team de biciGO.*
