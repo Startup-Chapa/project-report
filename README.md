@@ -4645,7 +4645,7 @@ El equipo deberá mantener la trazabilidad entre tareas, commits, evidencias y c
 
 ### 5.3.1. Diseño de Entrevistas.
 
-# Preguntas de entrevistas de validacion
+**Preguntas de entrevistas de validación**
 Para recordar ¿Cómo te movilizas normalmente para ir a estudiar, trabajar o reunirte con tus amigos? ¿Sueles utilizar bicicleta?
 
 ¿Qué dificultades encuentras cuando necesitas conseguir una bicicleta, especialmente cuando tienes prisa o es tarde?
@@ -4661,6 +4661,7 @@ Qué te pareció el proceso de ingresar tu punto de partida y tu destino para so
 ¿Utilizarías BiciGo para tus desplazamientos cotidianos? ¿En qué situaciones te resultaría más útil y qué podría impedirte usarla?
 
 Si pudieras cambiar o agregar una sola cosa a la aplicación para que fuera más útil para los jóvenes, ¿qué sería?
+
 ### 5.3.2. Registro de Entrevistas.
 
 #### Entrevista 1
@@ -4690,6 +4691,20 @@ Si pudieras cambiar o agregar una sola cosa a la aplicación para que fuera más
 ![Imagen 2. Evidencia de la entrevista de validación de BiciGO](./Resources/chapter5/entrevista-validacion2.png)
 
 *Resumen de apreciaciones:* El entrevistado consideró que el proceso de ingresar el punto de partida y el destino en la aplicación BiciGO es sencillo y rápido, destacando que no genera distracciones innecesarias. Asimismo, valoro positivamente conocer la tarifa estimada antes de confirmar el viaje, ya que esta brinda transparencia y permite que cada usuario decida según su situación económica. Del mismo modo, señaló que utilizaría el servicio tanto para trasladarse a estudiar como para otros desplazamientos cotidianos, destacando la ventaja de las ciclovías frente al tráfico constante de Lima y el mayor control sobre sus tiempos de traslado en comparación con el transporte público. Como oportunidad de mejora, propuso incorporar puntos de interés en el mapa y durante los recorridos, como restaurantes, parques y tiendas, para enriquecer la experiencia e incentivar nuevos recorridos de manera que fomente el uso frecuente de la aplicación.
+
+#### Entrevista 3
+
+| Campo | Detalle |
+|---|---|
+| Entrevistado | Luis Camero (Luis Matías Gamero Miranda en la transcripción) |
+| Segmento | Usuario de movilidad urbana con trayectos cortos y cotidianos que busca evitar el tráfico y el taxi |
+| Entrevistador | Eduardo Manuel Aguirre Ramos |
+| Video | [Ver entrevista en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a860_upc_edu_pe/IQCk_WspUHNsSbAQVXsBC_CpAfCM9x2mMfreEPILx-pht3o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ngosf6) |
+| Tiempo | 00:00–12:19 (12 min 19 s) |
+
+![Imagen 2. Evidencia de la entrevista de validación de BiciGO](./Resources/chapter5/entrevista-validacion3.png)
+
+*Resumen de apreciaciones:* El entrevistado indicó que se moviliza habitualmente en bus, combi o tren y recurre a la bicicleta sobre todo en tramos cortos o cuando hay ciclovía. Valoró positivamente que BiciGo esté pensada para trayectos rápidos en Lima y que permita crear una cuenta, ubicar bike points, desbloquear una unidad, seguir el recorrido con tarifas o planes, devolverla en un punto autorizado y reportar fallas; el ingreso del origen y el destino le pareció directo y rápido, y la tarifa estimada previa útil para cuidar su presupuesto. Señaló que solicitar la bicicleta desde la app da más confianza que improvisar en la calle porque el alquiler queda registrado y existe control de mantenimiento, aunque la seguridad sigue dependiendo de la zona, la hora y las ciclovías. La usaría en su día a día para ir a clases, dar vueltas rápidas y moverse en horas punta cuando el taxi sale caro para pocas cuadras; entre las barreras mencionó la falta de bicis o estacionamiento cerca del origen y destino, quedarse sin internet, las opciones de pago, una ruta insegura y zonas aún no cubiertas. Como mejora propuso compartir el viaje en tiempo real, dividir la tarifa entre acompañantes e incluir lugares útiles en el mapa, como cafés, parques y puntos de encuentro.
 
 ### 5.3.3. Evaluaciones según heurísticas.
  
